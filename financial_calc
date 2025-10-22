@@ -1,0 +1,20 @@
+def financial_calculator():
+    print("Welcome to the Financial Calculator!")
+    print("payment periods: weekly, bi-weekly, monthly")
+
+payment_period = input("How often do you get paid?, Weekly, Bi-weekly, or Monthly? ").lower().strip()
+income = float(input("How much do you make in that period? $"))
+
+spend = income * 0.5
+save = income * 0.3
+invest = income * 0.2
+
+print("Here's your personal financial breakdown:")
+print(f"Spend: ${spend}")
+print(f"Save: ${save}")
+print(f"Invest: ${invest}")
+
+if income >= 1000000000:
+    print("you finna be rich boy")
+elif income <= 10000:
+    print("Your broke lil boy, but i believe in you, sorta kinda. But I have some faith...")
